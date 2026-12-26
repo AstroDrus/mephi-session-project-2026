@@ -1,0 +1,286 @@
+    1  su
+    2  ls
+    3  cd /run/media/andrew/
+    4  ls
+    5  cd VBox_GAs_7.1.18/
+    6  sudo ./VBoxLinuxAdditions.run 
+    7  reboot
+    8  sudo /run/media/andrew/VBoxLinuxAdditions.run 
+    9  sudo /run/media/andrew/VBox_GAs_7.1.18/VBoxLinuxAdditions.run 
+   10  sudo reboot 
+   11  seinfo 
+   12  clear
+   13  dnf info
+   14  clear
+   15  man rpm
+   16  man rpm | grep -q
+   17  man rpm | grep -l
+   18  man rpm | grep --quite
+   19  grpe help
+   20  grep help
+   21  grep --help
+   22  clear
+   23  rpm --help
+   24  rpm -qf /etc/selinux/config 
+   25  man debugfs
+   26  ls
+   27  ls -l /etc/passwd
+   28  ll /etc/passwd
+   29  ls -il
+   30  ls -il /etc/passwd
+   31  stat /etc/passwd
+   32  clear
+   33  stat /etc/passwd
+   34  sile /etc/passwd
+   35  file /etc/passwd
+   36  file -a /etc/passwd
+   37  clear
+   38  stat /etc/passwd
+   39  sudo su
+   40  useradd --help 
+   41  ls
+   42  cd ..
+   43  ls
+   44  cd ~/
+   45  LS
+   46  ls
+   47  cd Рабочий\ стол/
+   48  ды
+   49  ls
+   50  sudo su
+   51  cd ..
+   52  getcap ./cat 
+   53  sudo setcap "cap_dac_read_search=ep" cat
+   54  getcap ./cat 
+   55  ./cat /etc/shadow
+   56  sudo su
+   57  ls
+   58  ./chown root id 
+   59  whireis -b id
+   60  whereis -b id
+   61  ./chown root /usr/bin/id 
+   62  sudo su
+   63  clear
+   64  stat /home/user1 > ~/stat.out
+   65  ls
+   66  rm -r cat 
+   67  rm -r ./cat 
+   68  rm -r ./chown 
+   69  ls
+   70  cat stat.out 
+   71  history 
+   72  sudo cp /usr/bin/cat ~/chown_HW
+   73  sudo cp /usr/bin/cat ~/cat_HW
+   74  ls
+   75  rm -r chown_HW 
+   76  sudo setcap "cap_chown=ep" cat
+   77  sudo setcap "cap_dac_read_serach=ep" cat
+   78  sudo setcap "cap_dac_read_serach=ep" cat_HW 
+   79  sudo setcap "cap_dac_read_serach=ep" ~/cat_HW 
+   80  cd ~/
+   81  sudo setcap "cap_dac_read_serach=ep" cat_HW 
+   82  clear
+   83  cd ~/
+   84  ls
+   85  rm -r cat_HW 
+   86  cp /usr/bin/cat .
+   87  sudo setcap "cap_dac_read_search=ep" cat
+   88  getcap ./ cat 
+   89  ./cat /etc/shadow 
+   90  cp /usr/bin/chown .
+   91  ls
+   92  sudo chown root:root ./chown 
+   93  sudo chmod u+s ./chown 
+   94  clear
+   95  ls
+   96  stat ./cat >> stat.out
+   97  stat ./chown >> stat.out
+   98  cat stat.out 
+   99  getcap ./cat > ./getcap.out
+  100  ps aux > ./proc.out
+  101  cat proc.out 
+  102  sudo su
+  103  ls
+  104  cat /etc/sudoers > ./sudoers.out
+  105  sudo cat /etc/sudoers > ./sudoers.out
+  106  sudo cat /etc/group > ./group.out
+  107  sudo cat /etc/shadow > ./shadow.out
+  108  sudo cat /etc/passwd > ./passwd.out
+  109  ls
+  110  sudo su
+  111  history > ./history.out
+  112  ls
+  113  cat history.out 
+  114  sudo history >> ./history.out
+  115  sudo su
+  116  cat history.out 
+  117  ls
+  118  cd /etc/squid/
+  119  ls
+  120  cp squid.conf squid.conf.bak
+  121  sudo cp squid.conf squid.conf.bak
+  122  s
+  123  ls
+  124  cat squid.conf.bak 
+  125  sudo squid.conf.bak
+  126  sudo cat squid.conf.bak
+  127  su
+  128  cd /media/
+  129  ls
+  130  su
+  131  sudo yam install -y openvpn easy-rsa
+  132  sudo dnf install -y openvpn easy-rsa
+  133  sudo dnf install -y openvpn
+  134  cd /usr/share/
+  135  ls
+  136  easy-rsa/3
+  137  cd easy-rsa/3
+  138  ls
+  139  vi easyrsa 
+  140  vi ./vars
+  141  ls
+  142  cat easyrsa 
+  143  sudo ./easyrsa init-pki
+  144  ls
+  145  sudo ./easyrsa build-ca
+  146  ls
+  147  cd pki/
+  148  sudo cd pki/
+  149  ls
+  150  su
+  151  ls
+  152  sudo ./easyrsa gen-dh
+  153  sudo ./easyrsa gen-req vpn-server nopass
+  154  ls
+  155  sudo ./easyrsa sign-req server vpn-server
+  156  sudo openvpn --genkey --secret pki/ta.key
+  157  sudo openvpn --genkey secret pki/ta.key
+  158  cd  /etc/openvpn/server/
+  159  sudo cd /etc/openvpn/server/
+  160  ls
+  161  su
+  162  sudo systamctl start openvpn-server@server
+  163  sudo systemctl start openvpn-server@server
+  164  ls
+  165  sudo ./easyrsa gen-rea Andrew_test nopass
+  166  sudo ./easyrsa gen-req Andrew_test nopass
+  167  sudo ./easyrsa sign-req client Andrew_test
+  168  sudo mkdir /etc/openvpn/ovpn
+  169  cd  /etc/openvpn/ovpn
+  170  sudo /etc/openvpn/ovpn/base-client.conf
+  171  sudo vi /etc/openvpn/ovpn/base-client.conf
+  172  history
+  173  history > Desktop/VPN_history.out
+  174  clear
+  175  ip 
+  176  ip a
+  177  nmcli device status
+  178  ping -c 4 8.8.8.8 > ping.out
+  179  ls
+  180  cat ping.out 
+  181  clear
+  182  sudo hostnamectl set-hostname mephi-2026.domain.local
+  183  hostname
+  184  sudo dnf update
+  185  sudo dnf install nginx
+  186  sudo dnf install libcap-ng-utilits
+  187  sudo dnf install libcap-ng-utils
+  188  sudo dnf download tcpdump --destdir=/tmp
+  189  dnf history > ~/dnf.out
+  190  ls
+  191  lsblk
+  192  sudo fdisk /dev/sdb
+  193  lsblk
+  194  sudo mkfs.ext4 -L MEPHI_WEB /dev/sdb1
+  195  unmount /dev/sbd1
+  196  lsblk -f
+  197  sudo fsblk -l /dev/sdb1
+  198  sudo fdisk -l /dev/sdb1
+  199  sudo poweroff
+  200  lsblk
+  201  sudo fdisk /dev/sdc
+  202  sudo mkfs.ext4 -L MEPHI_WEB /dev/sdc1
+  203  sudo mkdir /mephi-web
+  204  sudo vi /etc/fstab
+  205  sudo mount -a
+  206  sudo vi /etc/fstab
+  207  sudo mount -a
+  208  df -h /mephi-web/
+  209  sudo systemctl enable nginx --now
+  210  systemctl status nginx
+  211  man journalctl
+  212  sudo journalctl -u nginx > ~/journalctl.out
+  213  cat  ~/journalctl.out
+  214  clear
+  215  sudo mkdir /data/mephi-2026
+  216  ls /data
+  217  sudo mkdir /data
+  218  sudo mkdir /data/mephi-2026
+  219  id 
+  220  id user1 
+  221  sudo userdel -r user1
+  222  id user1 
+  223  sudo groupadd curators -g 4444
+  224  sudo useradd -u 5501 user1
+  225  sudo useradd -u 5502 user2
+  226  sudo useradd -u 5503 user3
+  227  sudo useradd -m -G curators curator1
+  228  sudo useradd -m -G curators curator2
+  229  sudo passwd user1
+  230  sudo passwd user2
+  231  sudo passwd user3
+  232  sudo passwd curator1
+  233  sudo passwd curator2
+  234  clear
+  235  setfacl -v
+  236  clear
+  237  sudo setfacl -m u:user1:rwx,u:user2:rwx,u:user3:rwx,g:curators:r-x,o::--- /data/mephi-2026
+  238  sudo setfacl -d -m u:user1:rwx,u:user2:rwx,u:user3:rwx,g:curators:r-x,o::--- /data/mephi-2026
+  239  getenforce 
+  240  getenforce > ~/getenforce.out
+  241  sudo vi /etc/nginx/nginx.conf
+  242  sudo nginx -t
+  243  sudo systemctl restart nginx
+  244  ls -l /usr/sbin/tcpdump
+  245  sudo setcap cap_net_admin,cap_net_raw+ep /usr/sbin/tcpdump
+  246  sudo getcap /usr/sbin/tcpdump
+  247  sudo getcap /usr/sbin/tcpdump > ~/getcap.out
+  248  sudo vi /etc/security/access.conf 
+  249  sudo vi /etc/pam.d/login 
+  250  man chage
+  251  sudo chage -M 90 user1 user2 user3 curator1 curator2
+  252  sudo chage -M 90 user1
+  253  sudo chage -M 90 user2
+  254  sudo chage -M 90 user3
+  255  sudo chage -M 90 curator1
+  256  sudo chage -M 90 curator2
+  257  chage -l user1
+  258  sudo chage -l user1
+  259  clear
+  260  sudo vi /etc/security/pwquality.conf
+  261  sudo chage -l user1
+  262  sudo touch /data/mephi-2026/ index.html
+  263  sudo vi /data/mephi-2026/ index.html
+  264  sudo vi /data/mephi-2026/index.html
+  265  curl http://127.0.0.12
+  266  curl http://localhost
+  267  sudo vi /data/mephi-2026/index.html
+  268  curl http://127.0.0.12
+  269  sudo ausearch -m avc -ts recent
+  270  ls -Z /mephi-web/
+  271  sudo restorecon -Rv /mephi-web
+  272  sudo systemctl restart nginx
+  273  curl http://127.0.0.12
+  274  sudo semanage fcontext -a -t httpd_sys_content_t "/mephi-web(/.*)?"
+  275  sudo restorecon -Rv /mephi-web
+  276  sudo systemctl restart nginx
+  277  curl http://127.0.0.12
+  278  sudo touch /mephi-web/index.html
+  279  sudo vi /mephi-web/index.html
+  280  curl http://127.0.0.12
+  281  clear
+  282  curl http://localhost
+  283  sudo rm /data/mephi-2026/index.html 
+  284  sudo ls /data/mephi-2026/index.html 
+  285  sudo ls /data/mephi-2026/
+  286  history > ~/history.out
